@@ -1,17 +1,16 @@
-# Tyler Cox — portfolio
+# Tyler Cox | Software engineering portfolio
 
-Next.js portfolio for Tyler's May 2027 Ohio State graduation and June/July 2027 availability. Live site: https://tyler-portfolio-site.vercel.app
+Explore my full-stack and backend projects, from a motorcycle shop’s inventory system to a nutrition app for web and iOS. I built this site with Next.js and TypeScript.
 
-## Current site
+[Visit the portfolio](https://tylercox.dev) · [Browse projects](https://tylercox.dev/work) · [View résumé](https://tylercox.dev/resume)
 
-- Warm editorial design, responsive navigation, visible keyboard focus and reduced-motion support.
-- IncidentOPS case study with four original screenshots and documented provenance.
-- MacroMesh / Calorie Compass case study with its fixed offline benchmark clearly scoped.
-- CPU Scheduler Visualizer case study and a working scheduling sketch.
-- Updated online resume, unchanged approved PDF, live demos, repositories and direct contact.
-- Social sharing artwork, route metadata, sitemap and robots rules.
+## Selected work
 
-Personal projects are distinct from campus employment. The approved PDF in `public/Tyler-Cox-Resume.pdf` retains SHA256 `057276b351f0600a6aed2bd76dc3e7d163f7703f7e289e3b5fd970641c36ec9d`.
+- [JJC’s Vintage Bikes](https://tylercox.dev/work/jjcs-vintage-bikes) covers storefront inventory and how the owner handles buyer offers.
+- [MacroMesh](https://tylercox.dev/work/macromesh) follows a meal from a text description through review and saving.
+- [IncidentOps](https://tylercox.dev/work/incidentops) shows how analysts investigate login patterns and document cases.
+
+I graduate from Ohio State in May 2027. I’m available for part-time work in January 2027 and full-time work in May 2027.
 
 ## Development
 
@@ -27,7 +26,7 @@ npm run build
 npm run start
 ```
 
-Tests verify factual content, project links, the approved PDF checksum and scheduling behavior. Desktop/mobile browser review checks navigation, screenshot switching and scheduling interactions without Playwright. The runtime dependency audit passed with zero vulnerabilities during this update; this does not describe development dependencies.
+Tests verify factual content, project links, the approved PDF checksum and scheduling behavior. Desktop/mobile browser review checks navigation, screenshot switching and scheduling interactions without Playwright.
 
 ## Content and release
 
